@@ -1,0 +1,6 @@
+{
+  "name": "Versi",
+  "description": "3D vegetation, street lamp, and HDRI environment assets imported from sonibang20-lang/Versi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
